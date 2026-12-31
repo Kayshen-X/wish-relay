@@ -1,0 +1,9 @@
+.DS_Store
+*.json
+*.txt
+*.log
+*.zip
+*.csv
+*心愿接力-*.png
+.cache/
+node_modules/
