@@ -2,7 +2,7 @@
 
 [打开 2027 AI 心愿接力](https://kayshen-x.github.io/wish-relay/)
 
-这是一个在浏览器中运行的接力抽签器。活动由 [K 神](https://x.com/kayshen_xu) 发起。请在 X 的活动原帖下许愿，网页只用于整理名单、随机抽号和交棒。
+这是一个在浏览器中运行的接力抽签器。活动由 [K 神](https://x.com/kayshen_xu) 发起。请在 [X 活动原帖](https://x.com/kayshen_xu/status/2138666515314754031) 下许愿，网页只用于整理名单、随机抽号和交棒。
 
 ## 给主理人
 

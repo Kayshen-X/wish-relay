@@ -249,3 +249,22 @@ body:has(dialog[open]){overflow:hidden}
  .stepper button{position:relative}
  .stepper button:before{content:'';position:absolute;inset:-4px}
 }
+
+.activity{color:var(--red);gap:.32em}
+.activity:hover{color:#881d15;text-decoration:underline;text-underline-offset:.24em}
+.activity .icon:first-child,.footer-user{display:none}
+.activity .jump{stroke-width:2.8;width:.88em;height:.88em}
+@media(max-width:680px){
+ .profile{display:none}
+ .navrule{order:1}
+ .activity{order:2;white-space:nowrap}
+ .activity .icon:first-child{display:inline-block}
+ .footer-user{display:inline-flex;align-items:center;margin-left:.85em;color:#695547;letter-spacing:0}
+}
+@media(max-width:380px){
+ nav{gap:8px;font-size:13px}
+ .navrule,.activity .jump{display:none}
+ nav #instructions{gap:.32em}
+ .brand{font-size:18px}
+ .brand img{width:34px}
+}
